@@ -9,7 +9,7 @@ We are delighted to share that the twelth Book Dash was hosted successfully from
 Accepted participants, trainers and presenters in alphabetical order:
 Alexandra Araujo Alvarez (*), Arielle Bennett (*), Emma Karoune (*), Esther Plomp (*), Gigi Kenneth, Goodnews Sandy, Johanna Bayer, Jyoti Singh, Kirstie Whitaker, Malvika Sharan, Precious Onyewuchi (*), Sara Villa (*), Saranjeet Kaur, Tian Cai.
 
-At the in-person session on 20 May, there were 6 participants (complete names with Esther)
+At the in-person session on 20 May, there were 6 participants. [A blogpost](https://www.linkedin.com/pulse/book-dashing-netherlands-the-turing-way-twbve/) was writen by Esther Plomp, Neha Moopen and Hanne Oberman to share the in-person session in the Netherlands
 
 ## Highlights 
 
