@@ -4,12 +4,12 @@
 
 The Turing Way Book Dash events are a less intense version of Book Sprints, where participants collaboratively work on The Turing Way guides synchronously to develop new chapters and review/edit existing ones to make them more accessible, comprehensive and up-to-date. They also contribute to enhancing the project by improving the ways we work in the community and take lead on accomplishing different tasks or subprojects. [Read more about The Turing Way Book Dash here]([https://the-turing-way.netlify.app/community-handbook/bookdash.html)
 
-We are delighted to share that the twelth Book Dash was hosted successfully from 18 to 19 May 2026 with 14 participants, online and 20 May in-person at Netherlands.
+We are delighted to share that the twelfth Book Dash was hosted successfully from 18 to 19 May 2026 with 14 participants, online and 20 May in-person at Netherlands.
 
-Accepted participants, trainers and presenters in alphabetical order:
-Alexandra Araujo Alvarez (*), Arielle Bennett (*), Emma Karoune (*), Esther Plomp (*), Gigi Kenneth, Goodnews Sandy, Johanna Bayer, Jyoti Singh, Kirstie Whitaker, Malvika Sharan, Precious Onyewuchi (*), Sara Villa (*), Saranjeet Kaur, Tian Cai.
+Accepted participants, organizers, and presenters in alphabetical order:
+Alexandra Araujo Alvarez, Arielle Bennett, Emma Karoune, Esther Plomp, Gigi Kenneth, Goodnews Sandy, Johanna Bayer, Jyoti Singh, Kirstie Whitaker, Malvika Sharan, Precious Onyewuchi, Sara Villa, Saranjeet Kaur, Tian Cai.
 
-At the in-person session on 20 May, there were 6 participants. [A blogpost](https://www.linkedin.com/pulse/book-dashing-netherlands-the-turing-way-twbve/) was writen by Esther Plomp, Neha Moopen and Hanne Oberman to share the in-person session in the Netherlands
+At the in-person session on 20 May, there were 6 participants. [A blogpost](https://www.linkedin.com/pulse/book-dashing-netherlands-the-turing-way-twbve/) was writen by Esther Plomp, Flavio Hafner and Rena Bakhshi to share the in-person session in the Netherlands.
 
 ## Highlights 
 
@@ -61,13 +61,10 @@ Issue to add some resources and maybe expand on 'How to start a podcast section'
 How to ask a busy person for help. We want to include a small section on how to ask a busy researcher for help or for information
 
 ### [4737 [TO EDIT]: Social Media for Research Communications](https://github.com/the-turing-way/the-turing-way/issues/4637)
-This chapter should be updated with Mastodon and Bluesky...maybe other resources
+This chapter should be updated with Mastodon and Bluesky and maybe other resources
 
 ### [4639 Book Dash update on The Turing Way x St. Jude discussions and contributions](https://github.com/the-turing-way/the-turing-way/issues/4639)
 A summary of how St. Jude is using the Book Dash week to scope, draft, and review practical contributions that can help make AI and data science practices more accessible, responsible, and usable for a broad research community.
-
-Our local goal is to support colleagues across technical and non-technical roles, including lab-based researchers, educators, and people who may feel left behind by fast-moving AI conversations, by identifying guidance that is generalizable and useful beyond our institution. Where appropriate, we hope to contribute that work back to The Turing Way.
-
 
 ### Pull requests
 * [Add all contributor locations on a world map from public GitHub profiles](https://github.com/the-turing-way/the-turing-way/pull/4622)
@@ -84,18 +81,10 @@ Our local goal is to support colleagues across technical and non-technical roles
 * [Update social-media.md](https://github.com/the-turing-way/the-turing-way/pull/4638)
 * [Update vcs-git-merge.md](https://github.com/the-turing-way/the-turing-way/pull/4640)
 
-
-
-## New and existing chapter updates
-
-\_This section looks at chapters that were revised and updated during the May 2025 Book Dash. Other pull requests are still in progress.\_
-
-
 ## Our attendees also led and participated in the following social sessions:
 
 * 18 May - Show and Tell: led by Arielle Bennett
 * 19 May - AI: what we love and what we fear. A no filtered community discussion: led by Alexandra Araujo Alvarez
-
 
 ### Feedback 
 
@@ -109,28 +98,29 @@ The Book Dash working group reflected on the pluses and deltas of the Book Dash.
 * Low number of applications in general. 
 
 ## Book Dash working group feedback:
+
 ### A conversation about how to increase number of applicants was held. Ideas discussed:
-- we did a similar amount of promotions.
-- maybe not as much secondary outreach going on.
-- significant decrease in the activity overall in the turing way, also at collaboration cafe. 
-- what can we do about low numbers for Nov bookdash?
+- We did a similar amount of promotions.
+- There was maybe not as much secondary outreach going on.
+- Significant decrease in the activity overall in The Turing Way, also at Collaboration Cafés. 
+- What can we do about low numbers for the November Book Dash?
 
 ### Book Dash Working group agreements 
 
 #### Governance:
-* AB wants to rotate out of chair of the bookdash working group and off the steering committee.
+* AB wants to rotate out of chair of the Book Dash working group and off the steering committee.
 * Esther agreed to chair with Ale as a co-chair
-* Emma preferred to not apply but will be applying for funding for next year and so could take over or help more then, if needed.  Will come with funds for london hub.
+* Emma preferred to not apply but will be applying for funding for next year and so could take over or help more then, if needed.  Will come with funds for London hub.
 
 #### Funding
-* Problem with accepting and giving out funds for the bookdash:
-    * how can we accept funds from SSI? what are our options?
+* Problem with accepting and giving out funds for the Book Dash:
+    * How can we accept funds from SSI? what are our options?
     * OLS - might be an option - need to check again with Laura about administering funds. RCM coop could hold the money for TTW, possibly, through Emma.
     * DRA option for merchandise and other funds - Emma has spoke to Joyce abpout this previously, so might be an option 
-    * Could we use funds to have scriberia? This would be easier to admister in term of money and also pay for workshops.
+    * Could we use funds to have Scriberia? This would be easier to admister in term of money and also pay for workshops.
     * Could we buy vouchers in bulk rather than doing individual claims for subsistence and honoriara?
 
-## Month  Book Dash Links
+## Book Dash Links
 
 - [Registration Form - General](https://docs.google.com/forms/d/1dk8KKSPhn8JSTnFX_e8e0XAYz6p9fy3LSensbOkGohM/edit)    
 - [Video: Book Dash Application Walk-Through](https://www.youtube.com/watch?v=ZG-KxZzOGXo)    
