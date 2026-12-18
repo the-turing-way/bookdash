@@ -21,7 +21,7 @@ The May 2026 Book Dash brought together smaller group of community members, gene
    * **Arielle Bennett** is Senior Researcher for Open Source Practices at the Alan Turing Institute. In The Turing Way, she has worked on writing, facilitating discussion and mentored contributions in the Guide for Ethical Research and Guide to Collaboration.
    * **Emma Karoune** is a Principal Researcher focusing on Research Community Building at The Alan Turing Institute, and an Environmental Archaeology and Palaeoecology open researcher. She has led several collaborations and discussions on chapters within the Guides for Collaboration and Communication including 'Getting started with GitHub' and chapters on writing for wider audiences such as blogs, lay summaries and social media.
   * **Esther Plomp** is a researcher at the University of Aruba, working for the Research Center. She has been a core contributor to the project developing, guiding and collaborating on chapters related to data management and reproducibility. 
- * **Goodnews Sandy** : Bio to be added
+ * **Goodnews Sandy** is a software developer and data policy expert, working on continental initiatives and promoting responsible data use across Africa. She supports the Turing Way community in localisation efforts and co-organises the bookdash events.
   * **Sara Villa** is a researcher and Senior Resident fellow at OLS. She is part of the Community Management working group at The Turing Way and has a strong focus in Open Science training. 
 
 ## Format of the event 
